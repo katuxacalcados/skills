@@ -1,7 +1,7 @@
 ---
 name: alimentacao-vault-ia
 title: Alimentação do Vault de IA
-description: Use quando pedirem para alimentar o Brain (vault de IA) a partir de chamados: extrair conhecimento útil de suporte, resoluções e orientações e virar notas no vault.
+description: "Use quando pedirem para alimentar o Brain (vault de IA) a partir de chamados: extrair conhecimento útil de suporte, resoluções e orientações e virar notas no vault."
 ---
 
 # Alimentação do Vault de IA (Brain) a partir de chamados

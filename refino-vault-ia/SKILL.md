@@ -1,7 +1,7 @@
 ---
 name: refino-vault-ia
 title: Refino do Vault de IA
-description: Use quando pedirem para organizar, limpar, conectar ou refinar o Brain (vault de IA): notas isoladas, setores, subcategorias, links e qualidade do conhecimento.
+description: "Use quando pedirem para organizar, limpar, conectar ou refinar o Brain (vault de IA): notas isoladas, setores, subcategorias, links e qualidade do conhecimento."
 ---
 
 # Refino do Vault de IA (Brain)
